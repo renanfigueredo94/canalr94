@@ -1,323 +1,323 @@
 {
-  "atualizadoEm": "2026-12-03T17:34:27+00:00",
+  "atualizadoEm": "2026-12-04T09:16:46+00:00",
   "programas": [
     {
       "id": 6,
       "canal": "AE",
-      "agora": "Polícia Em Ação",
-      "proximo": "Polícia Em Ação"
+      "agora": "Clientes Em Guerra",
+      "proximo": "Quem dá Mais?"
     },
     {
       "id": 7,
       "canal": "AMC",
-      "agora": "Respire",
-      "proximo": "Hellboy 2 - O Exército Dourado"
+      "agora": "Planet Action",
+      "proximo": "Planet Action"
     },
     {
       "id": 8,
       "canal": "AXN",
-      "agora": "Criminal Minds",
-      "proximo": "Criminal Minds"
+      "agora": "C.S.I. Miami",
+      "proximo": "C.S.I. Miami"
     },
     {
       "id": 10,
       "canal": "ANIMAL PLANET",
-      "agora": "A Família Irwin - Mordidas Extras",
-      "proximo": "Bichos Malcriados"
+      "agora": "Bichos Malcriados",
+      "proximo": "Criaturas Misteriosas Com Forrest Galante"
     },
     {
       "id": 11,
       "canal": "APARECIDA",
-      "agora": "Faça Você Mesmo",
-      "proximo": "Consagração e Visita Ao Santíssimo"
+      "agora": "Terço de Aparecida",
+      "proximo": "Missa de Aparecida - Santuário Nacional"
     },
     {
       "id": 12,
       "canal": "BAND NEWS",
-      "agora": "Tarde Bandnews",
-      "proximo": "Expresso Bandnews"
+      "agora": "Bandnews Hoje",
+      "proximo": "Jornal Gente"
     },
     {
       "id": 15,
       "canal": "BAND SPORTS",
-      "agora": "Al-Hilal x Diriyah - Ao Vivo",
-      "proximo": "The Outdoor Sports Show"
+      "agora": "Encontro de Craques",
+      "proximo": "Depois do Jogo"
     },
     {
       "id": 18,
       "canal": "CARTOON NETWORK",
-      "agora": "Os Jovens Titãs em Ação",
-      "proximo": "Os Jovens Titãs em Ação"
+      "agora": "Ursos Sem Curso",
+      "proximo": "Ursos Sem Curso"
     },
     {
       "id": 19,
       "canal": "GLOOB",
-      "agora": "Cine Gloob: Miraculous World: Nova Iorque, Heróis Unidos",
-      "proximo": "Cine Gloob: Miraculous World: Xangai, A Lenda de LadyDragon"
+      "agora": "Alvinnn!!! E Os Esquilos",
+      "proximo": "Alvinnn!!! E Os Esquilos"
     },
     {
       "id": 24,
       "canal": "CINEMAX",
-      "agora": "Titio Noel",
-      "proximo": "Uma Faísca de Natal"
+      "agora": "Código de Conduta",
+      "proximo": "Um Lutador Lendário"
     },
     {
       "id": 25,
       "canal": "COMBATE",
-      "agora": "Power Slap 28 - Ao Vivo",
-      "proximo": "Bkfc Fight Night: Richardson x Oxendine"
+      "agora": "Mundo Da Luta - Ep.17",
+      "proximo": "Jungle Fighters - Vida De Guerreiro 2026 Ep. 43"
     },
     {
       "id": 26,
       "canal": "CULTURA",
-      "agora": "Masha e o Urso",
-      "proximo": "Ninhos em Movimento"
+      "agora": "Energia",
+      "proximo": "Opinião"
     },
     {
       "id": 27,
       "canal": "DISCOVERY CHANNEL",
-      "agora": "Largados e Pelados",
-      "proximo": "Largados e Pelados"
+      "agora": "Construções no Alasca",
+      "proximo": "Febre do Ouro: Freddy Dodge ao Resgate"
     },
     {
       "id": 28,
       "canal": "DISCOVERY H&H",
-      "agora": "100 Dias Para Morar: Começando Do Zero",
-      "proximo": "90 Dias para Casar: Antes dos 90 Dias"
+      "agora": "Keith & Evan: Reformando com o Coração - Nova Orleans",
+      "proximo": "A Pequena Grande Família"
     },
     {
       "id": 30,
       "canal": "DISCOVERY KIDS",
-      "agora": "Talking Tom Heroes: Amigos com Superpoderes",
-      "proximo": "Mini Beat Power Rockers"
+      "agora": "Peppa Pig",
+      "proximo": "Peppa Pig"
     },
     {
       "id": 31,
       "canal": "DISCOVERY SCIENCE",
-      "agora": "Explodindo Tudo",
-      "proximo": "A China por Dentro"
+      "agora": "Códigos e Conspirações",
+      "proximo": "Desvendando o Passado"
     },
     {
       "id": 32,
       "canal": "DISCOVERY THEATER",
-      "agora": "Capitães da Lagosta",
-      "proximo": "Baía de Bristol"
+      "agora": "Sobreviventes do Gelo",
+      "proximo": "Aventureiros da Montanha"
     },
     {
       "id": 33,
       "canal": "DISCOVERY TURBO",
-      "agora": "Oficinaço",
-      "proximo": "Os Reis da Sucata"
+      "agora": "Te Devo Essa! Carros das Estrelas - México",
+      "proximo": "Máquinas Muito Loucas"
     },
     {
       "id": 34,
       "canal": "DISCOVERY WORLD",
-      "agora": "7 Piscinas Incríveis",
-      "proximo": "Viciados em Viagens"
+      "agora": "Paraísos Pelo Mundo: Praias",
+      "proximo": "Paraísos Pelo Mundo: Praias"
     },
     {
       "id": 38,
       "canal": "ESPN",
-      "agora": "F Show - Ao Vivo",
-      "proximo": "Mundo F - Ao Vivo"
+      "agora": "VT - Chelsea x Crystal Palace",
+      "proximo": "Sportscenter"
     },
     {
       "id": 39,
       "canal": "ESPN 2",
       "agora": "Sportscenter",
-      "proximo": "VT - Palmeiras x Estudiantes"
+      "proximo": "Sportscenter"
     },
     {
       "id": 40,
       "canal": "ESPN 3",
-      "agora": "Skechers World Champions Cup supporting Shriners Children's - Ao Vivo",
-      "proximo": "Skechers World Champions Cup supporting Shriners Children's - Ao Vivo"
+      "agora": "Bola de Prata",
+      "proximo": "VT - Basquete Universitário Feminino: South Carolina x Duke"
     },
     {
       "id": 41,
       "canal": "ESPN 4",
-      "agora": "Atlético Paso x Sevilla - Ao Vivo",
-      "proximo": "Clássicos ESPN"
+      "agora": "VT - Real Jaen x Valencia",
+      "proximo": "Bola da Vez: Aline Pellegrino, Diretora de Legado da Copa do Mundo Feminina"
     },
     {
       "id": 42,
       "canal": "ESPN 5",
-      "agora": "Mundial de Motovelocidade: GP da Comunidade Valenciana: Moto GP",
-      "proximo": "VT - NFL: Atlanta Falcons x Minnesota Vikings"
+      "agora": "VT - Eintracht Frankfurt x Borussia Dortmund",
+      "proximo": "VT - Cagliari x Milan"
     },
     {
       "id": 45,
       "canal": "GNT",
-      "agora": "Que História É Essa, Porchat?",
-      "proximo": "Avisa Lá Que Eu Vou"
+      "agora": "Dani-Se",
+      "proximo": "Fazendo A Festa"
     },
     {
       "id": 57,
       "canal": "GLOBO NEWS",
-      "agora": "Estúdio i - Ao Vivo",
-      "proximo": "GloboNews Mais - Ao Vivo"
+      "agora": "Jornal GloboNews (6h) - Ao Vivo",
+      "proximo": "GloboNews Em Ponto - Ao Vivo"
     },
     {
       "id": 59,
       "canal": "HBO",
-      "agora": "HBO Movies",
-      "proximo": "Velozes & Furiosos: Hobbs & Shaw"
+      "agora": "Supergirl",
+      "proximo": "Capitão Phillips"
     },
     {
       "id": 60,
       "canal": "HBO 2",
-      "agora": "Besouro Azul",
-      "proximo": "Sobrenatural: Agora Entre Nós"
+      "agora": "Livrai-nos do Mal",
+      "proximo": "Premonição 6: Laços de Sangue"
     },
     {
       "id": 61,
       "canal": "HBO FAMILY",
-      "agora": "Meu Malvado Favorito 2",
-      "proximo": "Uma História de Natal Natalina"
+      "agora": "Karatê Kid: Lendas",
+      "proximo": "DC Liga dos Superpets"
     },
     {
       "id": 64,
       "canal": "HBO PLUS",
-      "agora": "Devorador",
-      "proximo": "MIB - Homens de Preto 3"
+      "agora": "O Jogo da Invocação",
+      "proximo": "Godzilla"
     },
     {
       "id": 67,
       "canal": "HISTORY",
-      "agora": "Inexplicável",
-      "proximo": "Inexplicável"
+      "agora": "O Melhor De... Trato Feito",
+      "proximo": "O Melhor De... Trato Feito"
     },
     {
       "id": 74,
       "canal": "MEGAPIX",
-      "agora": "A Chamada",
-      "proximo": "Demolidor - O Homem Sem Medo"
+      "agora": "Nanny McPhee e As Lições Mágicas",
+      "proximo": "Deus Não Está Morto: Uma Luz na Escuridão"
     },
     {
       "id": 75,
       "canal": "MULTISHOW",
-      "agora": "Sessão Nostalgia - Toma Lá Da Cá",
-      "proximo": "Vai Que Cola"
+      "agora": "Blogueirinha Entrevista",
+      "proximo": "Atenção Para O Refrão"
     },
     {
       "id": 76,
       "canal": "OFF",
-      "agora": "7 Cumes",
-      "proximo": "Surfe Social Clube"
+      "agora": "Surfe Social Clube",
+      "proximo": "Visão De Rua"
     },
     {
       "id": 95,
       "canal": "REDE VIDA",
-      "agora": "Novena Maria Passa à Frente",
-      "proximo": "Meditação da Palavra Com Frei Gilson"
+      "agora": "Terço de Nossa Senhora",
+      "proximo": "O Pão Nosso"
     },
     {
       "id": 98,
       "canal": "SONY CHANNEL",
-      "agora": "Um Natal Muito, Muito Louco",
-      "proximo": "Eu, A Patroa e as Crianças"
+      "agora": "Bettys Diagnose",
+      "proximo": "Bettys Diagnose"
     },
     {
       "id": 99,
       "canal": "SPACE",
-      "agora": "Os Perdedores",
-      "proximo": "Despedida em Grande Estilo"
+      "agora": "Hollywood One on One",
+      "proximo": "Operação Fronteira Brasil"
     },
     {
       "id": 104,
       "canal": "SPORTV",
-      "agora": "Seleção sportv - Ao Vivo",
-      "proximo": "Globo Esporte"
+      "agora": "VT - Flamengo x Chapecoense",
+      "proximo": "VT - Santos x Botafogo"
     },
     {
       "id": 105,
       "canal": "SPORTV 2",
-      "agora": "VT - Praia Clube x Minas",
-      "proximo": "VT - Goiás x São José"
+      "agora": "VT - Montes Claros x Guarulhos",
+      "proximo": "Sem Bloqueio"
     },
     {
       "id": 106,
       "canal": "SPORTV 3",
-      "agora": "Diamond League - 14ª Etapa - Zurique, Suiça",
-      "proximo": "Diamond League - 15ª Etapa - Dia 1 - Bruxelas, Bélgica"
+      "agora": "Fórmula 1 - 1º Treino Livre - GP de Abu Dhabi - Ao Vivo",
+      "proximo": "Fórmula 2 - Classificação - Etapa Abu Dhabi - Ao Vivo"
     },
     {
       "id": 109,
       "canal": "STUDIO UNIVERSAL",
-      "agora": "Onde você está, Natal?",
-      "proximo": "Um Natal de Mudanças"
+      "agora": "Hollywood On Set",
+      "proximo": "Hollywood On Set"
     },
     {
       "id": 110,
       "canal": "TCM",
-      "agora": "Ben Hur",
-      "proximo": "Um Coração Solitário"
+      "agora": "Hollywood One On One 2026",
+      "proximo": "Ben Hur"
     },
     {
       "id": 111,
       "canal": "TLC",
-      "agora": "Amy e Tammy: Irmãs Contra o Peso",
-      "proximo": "Amy e Tammy: Irmãs Contra o Peso"
+      "agora": "A Pequena Grande Família",
+      "proximo": "A Pequena Grande Família"
     },
     {
       "id": 112,
       "canal": "TNT",
-      "agora": "Mandando Bala",
-      "proximo": "Noite sem Fim"
+      "agora": "Hollywood One on One",
+      "proximo": "TNT Buzz"
     },
     {
       "id": 114,
       "canal": "TNT SERIES",
-      "agora": "Law & Order SVU",
-      "proximo": "Law & Order SVU"
+      "agora": "Hollywood One on One",
+      "proximo": "TNT Buzz"
     },
     {
       "id": 116,
       "canal": "TELECINE ACTION",
-      "agora": "O Sobrevivente (2021)",
-      "proximo": "A Rainha Guerreira"
+      "agora": "MR-9: Missão Mortal",
+      "proximo": "57 Segundos"
     },
     {
       "id": 117,
       "canal": "TELECINE CULT",
-      "agora": "Manas",
-      "proximo": "Cópia Fiel"
+      "agora": "Dragões da Violência",
+      "proximo": "A Última Noite"
     },
     {
       "id": 118,
       "canal": "TELECINE FUN",
-      "agora": "Por Água Abaixo",
-      "proximo": "Shrek Terceiro"
+      "agora": "Roubo Nas Alturas",
+      "proximo": "Pokémon Ranger E O Lendário Templo Do Mar"
     },
     {
       "id": 119,
       "canal": "TELECINE PIPOCA",
-      "agora": "Apex",
-      "proximo": "O Conde de Monte Cristo (2024)"
+      "agora": "João e Maria",
+      "proximo": "Não Abra!"
     },
     {
       "id": 120,
       "canal": "TELECINE PREMIUM",
-      "agora": "Programação do Canal",
-      "proximo": "O Rei dos Reis"
+      "agora": "Kasa Branca",
+      "proximo": "Mãe Fora da Caixa"
     },
     {
       "id": 121,
       "canal": "TELECINE TOUCH",
-      "agora": "P.S. Eu Te Amo",
-      "proximo": "O Combinado Não Sai Caro"
+      "agora": "Jardim dos Desejos",
+      "proximo": "Touch Curtas: Eu Não Quero Voltar Sozinho"
     },
     {
       "id": 123,
       "canal": "UNIVERSAL",
-      "agora": "Chicago Med",
-      "proximo": "Chicago Fire"
+      "agora": "Law & Order: Svu",
+      "proximo": "Chicago Med"
     },
     {
       "id": 124,
       "canal": "WARNERCHANNEL",
-      "agora": "2 Broke Girls",
-      "proximo": "2 Broke Girls"
+      "agora": "Young Sheldon",
+      "proximo": "Young Sheldon"
     }
   ]
 }
