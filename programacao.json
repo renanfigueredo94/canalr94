@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T04:02:26+00:00",
+  "atualizadoEm": "2026-12-06T13:10:08+00:00",
   "programas": [
     {
       "id": 6,
@@ -10,314 +10,314 @@
     {
       "id": 7,
       "canal": "AMC",
-      "agora": "Bloodshot",
-      "proximo": "2012"
+      "agora": "Making The Movies",
+      "proximo": "Making The Movies"
     },
     {
       "id": 8,
       "canal": "AXN",
-      "agora": "Alert: Missing Persons Unit",
-      "proximo": "Alert: Missing Persons Unit"
+      "agora": "C.S.I",
+      "proximo": "NCIS: Hawai'i"
     },
     {
       "id": 10,
       "canal": "ANIMAL PLANET",
-      "agora": "Força-Tarefa Animal",
-      "proximo": "Veterinário das Montanhas"
+      "agora": "Veterinários do Texas",
+      "proximo": "Patrulheiros da Natureza"
     },
     {
       "id": 11,
       "canal": "APARECIDA",
-      "agora": "Medalhão.com",
-      "proximo": "Terço de Aparecida"
+      "agora": "Terra da Padroeira",
+      "proximo": "Missa de Aparecida - Santuário Nacional"
     },
     {
       "id": 12,
       "canal": "BAND NEWS",
-      "agora": "Economia Pra Você",
-      "proximo": "Viver Melhor"
+      "agora": "Viver Melhor",
+      "proximo": "Bandnews No Mundo"
     },
     {
       "id": 15,
       "canal": "BAND SPORTS",
-      "agora": "Amistoso Natal Sem Fome: Amigos do Narciso x Amigos do Gabigol - VT",
-      "proximo": "Mundo PBR"
+      "agora": "Yamalube R3 Cup: 6ª Etapa Goiânia (Super Final) - Ao Vivo",
+      "proximo": "Spartak Moscou x Dinamo Moscou - Ao Vivo"
     },
     {
       "id": 18,
       "canal": "CARTOON NETWORK",
-      "agora": "Ursos Sem Curso",
-      "proximo": "O Incrível Mundo de Gumball"
+      "agora": "O Mundo Maravilhosamente Estranho de Gumball",
+      "proximo": "O Mundo Maravilhosamente Estranho de Gumball"
     },
     {
       "id": 19,
       "canal": "GLOOB",
-      "agora": "Miraculous - As Aventuras de Ladybug",
-      "proximo": "Miraculous - As Aventuras de Ladybug"
+      "agora": "Cine Gloob: Miraculous World: Londres - Corrida Contra o Tempo",
+      "proximo": "Cine Gloob: Miraculous World: Tóquio - Força Estelar"
     },
     {
       "id": 24,
       "canal": "CINEMAX",
-      "agora": "Natal em Harmonia",
-      "proximo": "A Estrada"
+      "agora": "Um Natal em Hollywood",
+      "proximo": "Harry Potter e o Cálice de Fogo"
     },
     {
       "id": 25,
       "canal": "COMBATE",
-      "agora": "Power Slap 28",
-      "proximo": "Finais - Zagreb, Croácia"
+      "agora": "Jungle Fighters - Vida De Guerreiro 2026 Ep. 43",
+      "proximo": "Volta Ao Mundo Bambas 12"
     },
     {
       "id": 26,
       "canal": "CULTURA",
-      "agora": "Roda Viva",
-      "proximo": "Matéria de Capa"
+      "agora": "Agrocultura",
+      "proximo": "Negros em Foco"
     },
     {
       "id": 27,
       "canal": "DISCOVERY CHANNEL",
-      "agora": "Aeroporto - Área Restrita",
-      "proximo": "Aeroporto - Área Restrita"
+      "agora": "Éden",
+      "proximo": "Planeta Terra"
     },
     {
       "id": 28,
       "canal": "DISCOVERY H&H",
-      "agora": "100 Dias Para Morar: Começando Do Zero",
-      "proximo": "Reformas Incríveis"
+      "agora": "Masterchef: Profissionais Brasil",
+      "proximo": "Pesadelo Na Cozinha"
     },
     {
       "id": 30,
       "canal": "DISCOVERY KIDS",
-      "agora": "100% Lobo: O Livro de Hath",
-      "proximo": "Meio-irmãos, Meio-heróis"
+      "agora": "Bubble's Hotel",
+      "proximo": "Peppa Pig"
     },
     {
       "id": 31,
       "canal": "DISCOVERY SCIENCE",
-      "agora": "Febre do Ouro",
-      "proximo": "Desvendando o Passado"
+      "agora": "Megaconstruções",
+      "proximo": "Mistérios No Museu"
     },
     {
       "id": 32,
       "canal": "DISCOVERY THEATER",
-      "agora": "Polônia: A Última Fronteira",
-      "proximo": "O Mestre das Espadas"
+      "agora": "Mistérios da História",
+      "proximo": "Museu Mal-Assombrado"
     },
     {
       "id": 33,
       "canal": "DISCOVERY TURBO",
-      "agora": "Kindig Customs: Road To The Ridler",
-      "proximo": "Dupla do Barulho"
+      "agora": "Overhaulin': Os Supercarros",
+      "proximo": "Kindig Customs: Road To The Ridler"
     },
     {
       "id": 34,
       "canal": "DISCOVERY WORLD",
-      "agora": "Vende-se Pântano",
-      "proximo": "O Hotel Ideal"
+      "agora": "Fast Food Mania",
+      "proximo": "Vende-se Pântano"
     },
     {
       "id": 38,
       "canal": "ESPN",
-      "agora": "Ecos da Sulamericana",
-      "proximo": "Clássicos ESPN"
+      "agora": "Genoa x Torino - Ao Vivo",
+      "proximo": "Sportscenter Abre o Jogo - Ao Vivo"
     },
     {
       "id": 39,
       "canal": "ESPN 2",
       "agora": "Sportscenter",
-      "proximo": "VT - Frosinone x Internazionale"
+      "proximo": "Everton x Fulham - Ao Vivo"
     },
     {
       "id": 40,
       "canal": "ESPN 3",
-      "agora": "Ecos do Tênis 2026",
-      "proximo": "Especial Libertadores: Campanha do Campeão"
+      "agora": "F1: The Inside Line",
+      "proximo": "Momento ESPN: Em Nome dos Pais"
     },
     {
       "id": 41,
       "canal": "ESPN 4",
-      "agora": "ESPN Knockout: David Benavidez x Michal Cieslak - Ao Vivo",
-      "proximo": "F1: The Inside Line"
+      "agora": "VT - Santa Clara x Porto",
+      "proximo": "Momento ESPN"
     },
     {
       "id": 42,
       "canal": "ESPN 5",
-      "agora": "VT - Galatasaray x Rizespor",
-      "proximo": "ESPN Filmes: 30 for 30: Give Me The Ball!"
+      "agora": "Destaques da Conmebol Libertadores",
+      "proximo": "VT - FIBA Sulamericana: Flamengo x Nacional"
     },
     {
       "id": 45,
       "canal": "GNT",
-      "agora": "Bem Juntinhos",
-      "proximo": "Momento Que História É Essa, Porchat?"
+      "agora": "Angélica Ao Vivo",
+      "proximo": "Que Seja Doce"
     },
     {
       "id": 57,
       "canal": "GLOBO NEWS",
-      "agora": "Globo Repórter",
-      "proximo": "Liderança S/A GloboNews"
+      "agora": "Jornal GloboNews - Edição Das 10h - Ao Vivo",
+      "proximo": "Globo Rural"
     },
     {
       "id": 59,
       "canal": "HBO",
-      "agora": "Besouro Azul",
-      "proximo": "Não Solte!"
+      "agora": "O Esquadrão Suicida",
+      "proximo": "O Morro dos Ventos Uivantes"
     },
     {
       "id": 60,
       "canal": "HBO 2",
-      "agora": "Terremoto: A Falha de San Andreas",
-      "proximo": "Titio Noel"
+      "agora": "Megatubarão",
+      "proximo": "Beekeeper: Rede de Vingança"
     },
     {
       "id": 61,
       "canal": "HBO FAMILY",
-      "agora": "Pedro Coelho",
-      "proximo": "Harry Potter e a Câmara Secreta"
+      "agora": "Harry Potter e a Pedra Filosofal",
+      "proximo": "O Brilho do Natal"
     },
     {
       "id": 64,
       "canal": "HBO PLUS",
-      "agora": "After - Depois do Desencontro",
-      "proximo": "O Ritual"
+      "agora": "Duna: Parte Dois",
+      "proximo": "Godzilla e Kong: O Novo Império"
     },
     {
       "id": 67,
       "canal": "HISTORY",
-      "agora": "Arquivos Desclassificados Com David Duchovny",
-      "proximo": "Arquivos Desclassificados Com David Duchovny"
+      "agora": "O Melhor De... Trato Feito",
+      "proximo": "O Melhor De... Trato Feito"
     },
     {
       "id": 74,
       "canal": "MEGAPIX",
-      "agora": "Os Três Mosqueteiros: Milady",
-      "proximo": "Os Mortos Não Matam"
+      "agora": "Sempre Ao Seu Lado",
+      "proximo": "Demolidor - O Homem Sem Medo"
     },
     {
       "id": 75,
       "canal": "MULTISHOW",
-      "agora": "Vai Que Cola",
-      "proximo": "Vai Que Cola"
+      "agora": "O Verão Que Mudou A Minha Vida",
+      "proximo": "O Verão Que Mudou A Minha Vida"
     },
     {
       "id": 76,
       "canal": "OFF",
-      "agora": "Roteiro Das Ondas: Portugal",
-      "proximo": "Brava Mente"
+      "agora": "Euceano",
+      "proximo": "Skate The World"
     },
     {
       "id": 95,
       "canal": "REDE VIDA",
-      "agora": "Conta Comigo",
-      "proximo": "Juntos com São Miguel"
+      "agora": "Redevida Sertaneja",
+      "proximo": "Santa Missa - Direto da Catedral da Sé /SP"
     },
     {
       "id": 98,
       "canal": "SONY CHANNEL",
-      "agora": "Especial: Maus e Furiosos: Velozes e Furiosos 9",
-      "proximo": "Velozes e Furiosos 9"
+      "agora": "65 - Ameaça Pré-Histórica",
+      "proximo": "Os Cavaleiros do Zodíaco: Saint Seiya - O Começo"
     },
     {
       "id": 99,
       "canal": "SPACE",
       "agora": "C.S.I. Miami",
-      "proximo": "C.S.I"
+      "proximo": "C.S.I. Miami"
     },
     {
       "id": 104,
       "canal": "SPORTV",
-      "agora": "VT - Flamengo x Chapecoense",
-      "proximo": "VT - Santos x Botafogo"
+      "agora": "Futebol De Areia - Disputa De 3º Lugar - Ao Vivo",
+      "proximo": "Bundesliga"
     },
     {
       "id": 105,
       "canal": "SPORTV 2",
-      "agora": "VT - Fluminense x Brusque",
-      "proximo": "VT - Osasco x Minas"
+      "agora": "Faixa Olímpica: Lendas Da Natação - Episódio Único",
+      "proximo": "Vôlei de Praia - Itapema-SC - Ao Vivo"
     },
     {
       "id": 106,
       "canal": "SPORTV 3",
-      "agora": "Tênis de Mesa: Equipes Mistas - Ao Vivo",
-      "proximo": "Fórmula 1 - GP do Catar"
+      "agora": "Fórmula 1 - GP de Abi Dhabi - Ao Vivo",
+      "proximo": "Fórmula 1 - GP do Brasil - São Paulo"
     },
     {
       "id": 109,
       "canal": "STUDIO UNIVERSAL",
-      "agora": "O Verdadeiro Sentido do Natal",
-      "proximo": "Um Natal no Castelo"
+      "agora": "Uma Viagem de Natal",
+      "proximo": "Mrs. Miracle e a Alegria do Natal"
     },
     {
       "id": 110,
       "canal": "TCM",
-      "agora": "2001 - Uma Odisséia no Espaço",
-      "proximo": "Operação Corvo 2"
+      "agora": "A Cidade dos Amaldiçoados",
+      "proximo": "Rastros de Ódio"
     },
     {
       "id": 111,
       "canal": "TLC",
-      "agora": "Meu Grande Casamento Cigano",
-      "proximo": "Amor Fora das Grades"
+      "agora": "90 Dias na Cama: Chantel e Pedro em Família",
+      "proximo": "A Pequena Grande Família"
     },
     {
       "id": 112,
       "canal": "TNT",
-      "agora": "A Múmia (2017)",
-      "proximo": "Alexandre"
+      "agora": "Shazam!",
+      "proximo": "Todo Mundo Odeia O Chris"
     },
     {
       "id": 114,
       "canal": "TNT SERIES",
-      "agora": "Cold Case",
-      "proximo": "Cold Case"
+      "agora": "The Mentalist",
+      "proximo": "The Mentalist"
     },
     {
       "id": 116,
       "canal": "TELECINE ACTION",
-      "agora": "Especial Jason Statham: Adrenalina (2006)",
-      "proximo": "Os Enforcados"
+      "agora": "Carandiru",
+      "proximo": "Jurassic World: O Mundo Dos Dinossauros"
     },
     {
       "id": 117,
       "canal": "TELECINE CULT",
-      "agora": "Duas Garotas Românticas",
-      "proximo": "Dr. Mabuse, o Jogador"
+      "agora": "Programação do Canal",
+      "proximo": "Acossado"
     },
     {
       "id": 118,
       "canal": "TELECINE FUN",
-      "agora": "Viagem Das Garotas",
-      "proximo": "As Apimentadas: Entrar Para Ganhar"
+      "agora": "Uma Aventura Animal: A Grande Aventura Com Um Elefante.",
+      "proximo": "Pokémon - Zoroark: Mestre Das Ilusões"
     },
     {
       "id": 119,
       "canal": "TELECINE PIPOCA",
-      "agora": "Truque De Mestre: O 2º Ato",
-      "proximo": "Charlie, o Super Cão"
+      "agora": "Morte Súbita",
+      "proximo": "Casa Comigo?"
     },
     {
       "id": 120,
       "canal": "TELECINE PREMIUM",
-      "agora": "O Homem Invisivel (2020)",
-      "proximo": "O Natal da Família Keller"
+      "agora": "Minha Fera",
+      "proximo": "Aurora"
     },
     {
       "id": 121,
       "canal": "TELECINE TOUCH",
-      "agora": "Cartas Para Julieta",
-      "proximo": "Love Film Festival"
+      "agora": "Elis",
+      "proximo": "A Família Bélier"
     },
     {
       "id": 123,
       "canal": "UNIVERSAL",
-      "agora": "Chicago P.D.",
-      "proximo": "Chicago P.D."
+      "agora": "Law & Order: Svu",
+      "proximo": "Law & Order: Svu"
     },
     {
       "id": 124,
       "canal": "WARNERCHANNEL",
-      "agora": "Quero Ficar Com Polly",
-      "proximo": "The Big Bang Theory"
+      "agora": "+ Velozes + Furiosos",
+      "proximo": "Two and a Half Men"
     }
   ]
 }
