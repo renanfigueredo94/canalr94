@@ -1,17 +1,17 @@
 {
-  "atualizadoEm": "2026-12-25T03:21:11+00:00",
+  "atualizadoEm": "2026-12-25T10:49:06+00:00",
   "programas": [
     {
       "id": 6,
       "canal": "AE",
-      "agora": "Polícia Em Ação",
-      "proximo": "Polícia Em Ação"
+      "agora": "Quem dá Mais?",
+      "proximo": "Casos Arquivados"
     },
     {
       "id": 7,
       "canal": "AMC",
-      "agora": "Legalmente Loira",
-      "proximo": "Matilda"
+      "agora": "Planet Action",
+      "proximo": "Planet Action"
     },
     {
       "id": 8,
@@ -22,301 +22,301 @@
     {
       "id": 10,
       "canal": "ANIMAL PLANET",
-      "agora": "Extinto ou Não?",
-      "proximo": "O Aquário"
+      "agora": "Dra. Dee: Veterinária do Alasca",
+      "proximo": "Na Trilha dos Elefantes"
     },
     {
       "id": 11,
       "canal": "APARECIDA",
-      "agora": "Medalhão.com",
-      "proximo": "Terço de Aparecida"
+      "agora": "Bênção da Manhã",
+      "proximo": "Ao Redor do Altar"
     },
     {
       "id": 12,
       "canal": "BAND NEWS",
-      "agora": "Descobrindo os Tesouros do Brasil",
-      "proximo": "Opinião Do Dia"
+      "agora": "Bandnews Hoje",
+      "proximo": "Jornal Gente"
     },
     {
       "id": 15,
       "canal": "BAND SPORTS",
-      "agora": "Vibe: Volta de Ilhabela 90 km",
-      "proximo": "Oléé"
+      "agora": "Destaques do WST World Snooker Tour",
+      "proximo": "Bandsports News"
     },
     {
       "id": 18,
       "canal": "CARTOON NETWORK",
-      "agora": "Ursos Sem Curso",
-      "proximo": "Ursos Sem Curso"
+      "agora": "Irmão do Jorel",
+      "proximo": "Os Jovens Titãs em Ação"
     },
     {
       "id": 19,
       "canal": "GLOOB",
-      "agora": "Miraculous - As Aventuras de Ladybug",
-      "proximo": "Miraculous - As Aventuras de Ladybug"
+      "agora": "Alvinnn!!! E Os Esquilos",
+      "proximo": "Alvinnn!!! E Os Esquilos"
     },
     {
       "id": 24,
       "canal": "CINEMAX",
-      "agora": "Homem-Aranha 2",
+      "agora": "O Brilho do Natal",
       "proximo": "Uma Faísca de Natal"
     },
     {
       "id": 25,
       "canal": "COMBATE",
-      "agora": "One Fight Night 50",
-      "proximo": "Jungle Fight 159 - Mma World League - São Paulo, Sp"
+      "agora": "Volta Ao Mundo Bambas 12",
+      "proximo": "Glory Collison 10"
     },
     {
       "id": 26,
       "canal": "CULTURA",
-      "agora": "Missa do Galo",
-      "proximo": "Jornal da Cultura"
+      "agora": "Turbossauros",
+      "proximo": "Parquinho Jurássico"
     },
     {
       "id": 27,
       "canal": "DISCOVERY CHANNEL",
-      "agora": "Dinastias",
-      "proximo": "Dinastias"
+      "agora": "Largados e Pelados",
+      "proximo": "Largados e Pelados"
     },
     {
       "id": 28,
       "canal": "DISCOVERY H&H",
-      "agora": "Cirurgiões: No Limite da Vida",
-      "proximo": "Quilos Mortais: Como Eles Estão Agora?"
+      "agora": "A Guerra dos Bolos",
+      "proximo": "Cake Boss"
     },
     {
       "id": 30,
       "canal": "DISCOVERY KIDS",
-      "agora": "Mini Beat Power Rockers",
-      "proximo": "The Dog & Pony Show"
+      "agora": "Mermicorno: A Queda das Estrelas",
+      "proximo": "Hello Kitty Super Style"
     },
     {
       "id": 31,
       "canal": "DISCOVERY SCIENCE",
       "agora": "Universo Implacável",
-      "proximo": "Febre do Ouro"
+      "proximo": "Olho Crítico"
     },
     {
       "id": 32,
       "canal": "DISCOVERY THEATER",
-      "agora": "Garimpeiros de Ruínas: Melhores Negócios",
-      "proximo": "Os Reis do Esgoto"
+      "agora": "No Rastro do Pé-Grande",
+      "proximo": "Alasca: A Última Fronteira"
     },
     {
       "id": 33,
       "canal": "DISCOVERY TURBO",
-      "agora": "Dupla do Barulho",
-      "proximo": "Overhaulin': Os Supercarros"
+      "agora": "Carros Únicos",
+      "proximo": "Carros Únicos"
     },
     {
       "id": 34,
       "canal": "DISCOVERY WORLD",
-      "agora": "Casas de Férias Incríveis",
-      "proximo": "Paraísos Pelo Mundo: Praias"
+      "agora": "1000 Lugares para Conhecer Antes de Morrer",
+      "proximo": "Polônia: A Última Fronteira"
     },
     {
       "id": 38,
       "canal": "ESPN",
-      "agora": "Sportscenter",
-      "proximo": "VT - Palmeiras x Estudiantes"
+      "agora": "Ecos da Libertadores",
+      "proximo": "Clássicos ESPN"
     },
     {
       "id": 39,
       "canal": "ESPN 2",
-      "agora": "US Open Review Show",
-      "proximo": "Sportscenter"
+      "agora": "Sportscenter",
+      "proximo": "VT - NFL: New England Patriots x Kansas City Chiefs"
     },
     {
       "id": 40,
       "canal": "ESPN 3",
-      "agora": "Futebol Americano Universitário: San Diego State x UNLV - Ao Vivo",
-      "proximo": "Sportscenter Americano - Ao Vivo"
+      "agora": "VT - ESPN KnockOut: Anthony Cacace x Nick Ball",
+      "proximo": "Show da Rodada da EFL"
     },
     {
       "id": 41,
       "canal": "ESPN 4",
-      "agora": "VT - Manchester City x Hull City",
-      "proximo": "Especial Rally dos Sertões: Cada Qual No Seu Tempo"
+      "agora": "Bola da Vez: Hugo Jorge Bravo",
+      "proximo": "VT - Palmeiras x Estudiantes"
     },
     {
       "id": 42,
       "canal": "ESPN 5",
-      "agora": "VT - NFL: New England Patriots x Kansas City Chiefs",
-      "proximo": "Show da Rodada da Premier League"
+      "agora": "Adios Apache: Amistoso de Despedida de Carlos Tevez - Ao Vivo",
+      "proximo": "VT - NBB: Corinthians x Minas"
     },
     {
       "id": 45,
       "canal": "GNT",
-      "agora": "Que História É Essa, Porchat?",
-      "proximo": "Avisa Lá Que Eu Vou"
+      "agora": "Santa Ajuda",
+      "proximo": "Decora"
     },
     {
       "id": 57,
       "canal": "GLOBO NEWS",
-      "agora": "GloboNews Especial",
-      "proximo": "Jornal GloboNews - Edição Da Meia-Noite - Ao Vivo"
+      "agora": "GloboNews Em Ponto - Ao Vivo",
+      "proximo": "GloboNews Radar - Ao Vivo"
     },
     {
       "id": 59,
       "canal": "HBO",
-      "agora": "O Morro dos Ventos Uivantes",
-      "proximo": "Pai em Tempo Integral"
+      "agora": "Harry Potter e a Pedra Filosofal",
+      "proximo": "Harry Potter e a Pedra Filosofal"
     },
     {
       "id": 60,
       "canal": "HBO 2",
-      "agora": "Shazam! Fúria dos Deuses",
-      "proximo": "Velozes & Furiosos: Hobbs & Shaw"
+      "agora": "Pai em Tempo Integral",
+      "proximo": "Titio Noel"
     },
     {
       "id": 61,
       "canal": "HBO FAMILY",
-      "agora": "Natal em Harmonia",
-      "proximo": "Titio Noel"
+      "agora": "Harry Potter e a Pedra Filosofal",
+      "proximo": "Harry Potter e a Pedra Filosofal"
     },
     {
       "id": 64,
       "canal": "HBO PLUS",
-      "agora": "Superman",
-      "proximo": "A Hora do Mal"
+      "agora": "It: A Coisa",
+      "proximo": "Nas Terras Perdidas"
     },
     {
       "id": 67,
       "canal": "HISTORY",
-      "agora": "Alienígenas do Passado",
-      "proximo": "Alienígenas do Passado"
+      "agora": "Trato Feito",
+      "proximo": "O Melhor de Caçadores de Relíquias"
     },
     {
       "id": 74,
       "canal": "MEGAPIX",
-      "agora": "Carga Explosiva - O Legado",
-      "proximo": "MR-9: Missão Mortal"
+      "agora": "O Despertar De Uma Paixão",
+      "proximo": "Marley & Eu"
     },
     {
       "id": 75,
       "canal": "MULTISHOW",
-      "agora": "Sessão Nostalgia - Tapas E Beijos",
-      "proximo": "Sessão Nostalgia - A Grande Família"
+      "agora": "Chapolin",
+      "proximo": "Humor Multishow"
     },
     {
       "id": 76,
       "canal": "OFF",
-      "agora": "Nalu E Zay Pelo Mundo",
-      "proximo": "Nalu E Zay Pelo Mundo"
+      "agora": "Respira E Se Inspira",
+      "proximo": "Curtas Do Off: Bike Under The Lights"
     },
     {
       "id": 95,
       "canal": "REDE VIDA",
-      "agora": "Missa de Natal com Dom Odilo",
-      "proximo": "Conta Comigo"
+      "agora": "A Palavra do Arcebispo - Dom Paulo Mendes Peixoto",
+      "proximo": "Terço Bizantino"
     },
     {
       "id": 98,
       "canal": "SONY CHANNEL",
-      "agora": "Mamonas Assassinas",
-      "proximo": "Especial: Do Sony Channel, Com Amor - Que Horas Eu Te Pego?"
+      "agora": "Especial: Do Sony Channel, Com Amor - Juntos e Misturados",
+      "proximo": "Especial: Do Sony Channel, Com Amor - Pets: A Vida Secreta dos Bichos 2"
     },
     {
       "id": 99,
       "canal": "SPACE",
-      "agora": "Vencer ou Morrer",
+      "agora": "C.S.I. Miami",
       "proximo": "C.S.I. Miami"
     },
     {
       "id": 104,
       "canal": "SPORTV",
-      "agora": "NFL: Houston Texans x Philadelphia Eagles - Ao Vivo",
-      "proximo": "VT - Cruzeiro x Atlético-MG"
+      "agora": "VT - Paris Saint-Germain x Mamelodi Sundowns",
+      "proximo": "VT - Grêmio x Palmeiras"
     },
     {
       "id": 105,
       "canal": "SPORTV 2",
-      "agora": "VT - Norde Vôlei x Minas",
-      "proximo": "VT - Minas x Praia Clube"
+      "agora": "Diamond League - 14ª Etapa - Zurique, Suiça",
+      "proximo": "Diamond League - 15ª Etapa - Dia 1 - Bruxelas, Bélgica"
     },
     {
       "id": 106,
       "canal": "SPORTV 3",
       "agora": "SLS - Liga Mundial de Skate Street: Final Feminina - Paris",
-      "proximo": "SLS - Liga Mundial de Skate Street: Final Masculina - Paris"
+      "proximo": "SLS - Liga Mundial de Skate Street: Final Masculina"
     },
     {
       "id": 109,
       "canal": "STUDIO UNIVERSAL",
-      "agora": "O Verdadeiro Sentido do Natal",
-      "proximo": "Sob o Céu de Natal"
+      "agora": "Um Natal para Começar de Novo",
+      "proximo": "Mistletoe Murders"
     },
     {
       "id": 110,
       "canal": "TCM",
-      "agora": "Os Paranoicos",
-      "proximo": "O Abraço Partido"
+      "agora": "O Falcão Maltês",
+      "proximo": "Operação Corvo: Suzuran Contra Kurosaki"
     },
     {
       "id": 111,
       "canal": "TLC",
-      "agora": "O Vestido Ideal",
-      "proximo": "Bem-vindo à Família Plath"
+      "agora": "O Vestido Ideal: Reino Unido",
+      "proximo": "O Vestido Ideal: Reino Unido"
     },
     {
       "id": 112,
       "canal": "TNT",
-      "agora": "Harry Potter e as Relíquias da Morte: Parte 1",
-      "proximo": "Liga Espetacular"
+      "agora": "Animais Fantásticos: Os Crimes De Grindelwald",
+      "proximo": "Animais Fantásticos: Os Segredos de Dumbledore"
     },
     {
       "id": 114,
       "canal": "TNT SERIES",
-      "agora": "The Mentalist",
-      "proximo": "The Mentalist"
+      "agora": "Major Crimes",
+      "proximo": "Major Crimes"
     },
     {
       "id": 116,
       "canal": "TELECINE ACTION",
-      "agora": "Natal Com Velozes: Velozes & Furiosos 5 - Operação Rio",
-      "proximo": "Assassino A Preço Fixo"
+      "agora": "O Espião Que Sabia Demais",
+      "proximo": "Plano de Aposentadoria"
     },
     {
       "id": 117,
       "canal": "TELECINE CULT",
-      "agora": "Tudo Que Imaginamos Como Luz",
-      "proximo": "La Pointe Courte"
+      "agora": "A Lista De Schindler",
+      "proximo": "O Homem do Braço de Ouro"
     },
     {
       "id": 118,
       "canal": "TELECINE FUN",
-      "agora": "Babe - O Porquinho Atrapalhado Na Cidade",
-      "proximo": "Encantado"
+      "agora": "As Aventuras De Peabody & Sherman",
+      "proximo": "Vai Que Cola 2 - O Começo"
     },
     {
       "id": 119,
       "canal": "TELECINE PIPOCA",
-      "agora": "John Wick 4: Baba Yaga",
-      "proximo": "Jurassic World: O Mundo Dos Dinossauros"
+      "agora": "Pequenas Criaturas",
+      "proximo": "Pipoca Curtas: Nesta Data Querida"
     },
     {
       "id": 120,
       "canal": "TELECINE PREMIUM",
-      "agora": "O Peso Da Vitória",
-      "proximo": "Monster"
+      "agora": "Red Rooms: Obsessão Doentia",
+      "proximo": "Agente Rebelde"
     },
     {
       "id": 121,
       "canal": "TELECINE TOUCH",
-      "agora": "Maratona Crepúsculo: A Saga Crepúsculo: Amanhecer - Parte 2",
-      "proximo": "Maré Alta"
+      "agora": "Boyhood: Da Infância À Juventude",
+      "proximo": "Lacuna"
     },
     {
       "id": 123,
       "canal": "UNIVERSAL",
-      "agora": "Chicago P.D.",
-      "proximo": "Chicago P.D."
+      "agora": "Chicago Med",
+      "proximo": "Chicago Med"
     },
     {
       "id": 124,
       "canal": "WARNERCHANNEL",
-      "agora": "Gato de Botas 2: O Último Pedido",
+      "agora": "Como Treinar O Seu Dragão",
       "proximo": "Two and a Half Men"
     }
   ]
