@@ -1,17 +1,17 @@
 {
-  "atualizadoEm": "2026-12-26T15:07:46+00:00",
+  "atualizadoEm": "2026-12-26T19:23:29+00:00",
   "programas": [
     {
       "id": 6,
       "canal": "AE",
-      "agora": "Quem dá Mais?",
-      "proximo": "Quem dá Mais?"
+      "agora": "Casos Arquivados: Mortes No Velho Oeste",
+      "proximo": "Acusado: Culpado Ou Inocente?"
     },
     {
       "id": 7,
       "canal": "AMC",
-      "agora": "Matilda",
-      "proximo": "MIB: Homens De Preto 3"
+      "agora": "Jogos Vorazes: A Esperança - O Final",
+      "proximo": "A Saga Crepúsculo: Amanhecer - Parte 1"
     },
     {
       "id": 8,
@@ -22,290 +22,290 @@
     {
       "id": 10,
       "canal": "ANIMAL PLANET",
-      "agora": "Patrulheiros da Natureza",
-      "proximo": "Bichos Malcriados"
+      "agora": "Sobrevivendo ao Rio Sem Fim",
+      "proximo": "Extinto ou Não?"
     },
     {
       "id": 11,
       "canal": "APARECIDA",
-      "agora": "Missa de Aparecida - Santuário Nacional",
-      "proximo": "Retratos Femininos"
+      "agora": "Arquivo A",
+      "proximo": "Jornada Bíblica"
     },
     {
       "id": 12,
       "canal": "BAND NEWS",
       "agora": "Fim de Semana Bandnews",
-      "proximo": "Seus Filhos"
+      "proximo": "Bandnews Entrevistas"
     },
     {
       "id": 15,
       "canal": "BAND SPORTS",
-      "agora": "LA Open: Simples Masculino: Final - VT",
-      "proximo": "Vila Bandsports"
+      "agora": "Pro Tour STU Rio de Janeiro: Finais Park Feminino - VT",
+      "proximo": "Oléé"
     },
     {
       "id": 18,
       "canal": "CARTOON NETWORK",
-      "agora": "LEGO DC Shazam: Magia e Monstros",
-      "proximo": "Ursinhos Em Curso"
+      "agora": "Clarêncio, o Otimista",
+      "proximo": "Clarêncio, o Otimista"
     },
     {
       "id": 19,
       "canal": "GLOOB",
-      "agora": "Miraculous - As Aventuras de Ladybug",
-      "proximo": "Miraculous - As Aventuras de Ladybug"
+      "agora": "Cine Gloob: Miraculous World: Londres - Corrida Contra o Tempo",
+      "proximo": "Cine Gloob: Tarzan: A Evolução Da Lenda"
     },
     {
       "id": 24,
       "canal": "CINEMAX",
-      "agora": "It: A Coisa",
-      "proximo": "Sobrenatural: A Última Chave"
+      "agora": "Gritos Mortais",
+      "proximo": "A Lenda de Tarzan"
     },
     {
       "id": 25,
       "canal": "COMBATE",
-      "agora": "FMS Fight Night 13",
-      "proximo": "Ippon - Ep. 2"
+      "agora": "Glory Collison 10",
+      "proximo": "Boxing Pro Combat 3"
     },
     {
       "id": 26,
       "canal": "CULTURA",
-      "agora": "Opinião",
-      "proximo": "Agrocultura"
+      "agora": "Turma da Mônica",
+      "proximo": "Quintal no Interior"
     },
     {
       "id": 27,
       "canal": "DISCOVERY CHANNEL",
-      "agora": "Sete Mundos, Um Planeta",
-      "proximo": "México Selvagem"
+      "agora": "Desafio em Dose Dupla Brasil: Leo e Leite",
+      "proximo": "Largados e Pelados"
     },
     {
       "id": 28,
       "canal": "DISCOVERY H&H",
-      "agora": "Irmãos à Obra: Compra e Venda",
-      "proximo": "Irmãos à Obra: Compra e Venda"
+      "agora": "Imóveis Que Cabem No Bolso",
+      "proximo": "Te Devo Essa! Reforma das Estrelas"
     },
     {
       "id": 30,
       "canal": "DISCOVERY KIDS",
-      "agora": "Tá Chovendo Hambúrguer 2",
-      "proximo": "Peppa Pig"
+      "agora": "LEGO DREAMZzz: As Provas dos Caçadores de Sonhos",
+      "proximo": "Talking Tom Heroes: Amigos com Superpoderes"
     },
     {
       "id": 31,
       "canal": "DISCOVERY SCIENCE",
-      "agora": "Códigos e Conspirações",
-      "proximo": "Os Durões da História"
+      "agora": "Planeta Energia",
+      "proximo": "Mistérios No Museu"
     },
     {
       "id": 32,
       "canal": "DISCOVERY THEATER",
-      "agora": "Alasca - Perigo no Ar",
-      "proximo": "Alasca: A Última Fronteira"
+      "agora": "Aventureiros da Montanha",
+      "proximo": "Aventureiros da Montanha"
     },
     {
       "id": 33,
       "canal": "DISCOVERY TURBO",
-      "agora": "Carros Únicos",
-      "proximo": "Carros Únicos"
+      "agora": "Oficina de Sonhos",
+      "proximo": "Dupla do Barulho"
     },
     {
       "id": 34,
       "canal": "DISCOVERY WORLD",
-      "agora": "1000 Lugares para Conhecer Antes de Morrer",
-      "proximo": "Vende-se Pântano"
+      "agora": "Sabores da América: Bacon",
+      "proximo": "Buying Alaska"
     },
     {
       "id": 38,
       "canal": "ESPN",
-      "agora": "Fulham x Brighton & Hove Albion - Ao Vivo",
+      "agora": "Hull City x Liverpool - Ao Vivo",
       "proximo": "Sportscenter Abre o Jogo - Ao Vivo"
     },
     {
       "id": 39,
       "canal": "ESPN 2",
-      "agora": "Blackburn Rovers x Birmingham - Ao Vivo",
-      "proximo": "VT - NBA: Miami Heat x Boston Celtics"
+      "agora": "VT - NBA: Philadelphia 76ers x Los Angeles Lakers",
+      "proximo": "Sportscenter Abre o Jogo - Ao Vivo"
     },
     {
       "id": 40,
       "canal": "ESPN 3",
-      "agora": "ESPN FIlmes: Saban",
-      "proximo": "ESPN FIlmes: Saban"
+      "agora": "Futebol Americano Universitário: Virginia x Northwestern - Ao Vivo",
+      "proximo": "Futebol Americano Universitário: Illinois x North Carolina - Ao Vivo"
     },
     {
       "id": 41,
       "canal": "ESPN 4",
-      "agora": "Ipswich x Brentford - Ao Vivo",
-      "proximo": "Ecos do Tênis 2026"
+      "agora": "Futebol Americano Universitário: James Madison x Pittsburgh - Ao Vivo",
+      "proximo": "Futebol Americano Universitário: James Madison x Pittsburgh - Ao Vivo"
     },
     {
       "id": 42,
       "canal": "ESPN 5",
-      "agora": "VT - Palmeiras x Estudiantes",
-      "proximo": "Adios Apache: Amistoso de Despedida de Carlos Tevez - Ao Vivo"
+      "agora": "ESPN League",
+      "proximo": "Ecos da Libertadores"
     },
     {
       "id": 45,
       "canal": "GNT",
-      "agora": "Dog House Brasil",
-      "proximo": "Geladeiras Em Ação"
+      "agora": "Que História É Essa, Porchat?",
+      "proximo": "Avisa Lá Que Eu Vou"
     },
     {
       "id": 57,
       "canal": "GLOBO NEWS",
-      "agora": "Jornal GloboNews - Edição Do Meio-Dia - Ao Vivo",
-      "proximo": "Arquivo N"
+      "agora": "Globo Repórter",
+      "proximo": "GloboNews Especial"
     },
     {
       "id": 59,
       "canal": "HBO",
-      "agora": "Beekeeper: Rede de Vingança",
-      "proximo": "Sobrenatural: Agora Entre Nós"
+      "agora": "Jurassic World: Reino Ameaçado",
+      "proximo": "Aquaman 2: O Reino Perdido"
     },
     {
       "id": 60,
       "canal": "HBO 2",
-      "agora": "Covil de Ladrões 2",
-      "proximo": "Os Pequenos Vestígios"
+      "agora": "Mortal Kombat 2",
+      "proximo": "Supergirl"
     },
     {
       "id": 61,
       "canal": "HBO FAMILY",
-      "agora": "Emoji: O Filme",
-      "proximo": "Mulher-Maravilha 1984"
+      "agora": "Hotel Transilvânia",
+      "proximo": "Angry Birds: O Filme"
     },
     {
       "id": 64,
       "canal": "HBO PLUS",
-      "agora": "A Morte do Demônio: Em Chamas",
-      "proximo": "A Hora do Mal"
+      "agora": "Duna",
+      "proximo": "Duna: Parte Dois"
     },
     {
       "id": 67,
       "canal": "HISTORY",
-      "agora": "Mistérios Inexplorados Com Danny Trejo",
-      "proximo": "Grandes Máquinas Da História Com Dolph Lundgren"
+      "agora": "Inexplicável",
+      "proximo": "Grandes Mistérios da História Com Laurence Fishburne"
     },
     {
       "id": 74,
       "canal": "MEGAPIX",
-      "agora": "Os Croods",
-      "proximo": "Van Helsing - O Caçador De Monstros"
+      "agora": "O Escorpião Rei",
+      "proximo": "Deixados para Trás: O Início do Fim"
     },
     {
       "id": 75,
       "canal": "MULTISHOW",
-      "agora": "O Dono Do Lar",
-      "proximo": "Tô De Graça"
+      "agora": "Vai Que Cola",
+      "proximo": "Sessão Nostalgia - Tapas E Beijos"
     },
     {
       "id": 76,
       "canal": "OFF",
-      "agora": "África 360º",
-      "proximo": "Morando Na Estrada"
+      "agora": "Califorfun",
+      "proximo": "Califorfun"
     },
     {
       "id": 95,
       "canal": "REDE VIDA",
-      "agora": "Rosário da Vida",
-      "proximo": "Novena dos Filhos e Filhas de São José"
+      "agora": "Missa do Santuário Mãe de Deus",
+      "proximo": "Momento de Fé"
     },
     {
       "id": 98,
       "canal": "SONY CHANNEL",
-      "agora": "Especial: Do Sony Channel, Com Amor - Viagem 2: A Ilha Misteriosa",
-      "proximo": "Especial: Do Sony Channel, Com Amor - Venom: Tempo de Carnificina"
+      "agora": "Especial: Do Sony Channel, Com Amor - Jumanji: Próxima Fase",
+      "proximo": "Especial: Do Sony Channel, Com Amor - Independence Day"
     },
     {
       "id": 99,
       "canal": "SPACE",
-      "agora": "Perseguidor Implacável",
-      "proximo": "Vencer ou Morrer"
+      "agora": "Força de Proteção",
+      "proximo": "Atração Perigosa"
     },
     {
       "id": 104,
       "canal": "SPORTV",
-      "agora": "1995: No Tempo Dos Bad Boys",
-      "proximo": "1995: No Tempo Dos Bad Boys"
+      "agora": "Brasil Vs. Dunga - Futebol em Pé de Guerra",
+      "proximo": "sportv News - Ao Vivo"
     },
     {
       "id": 105,
       "canal": "SPORTV 2",
-      "agora": "VT - Minas x Praia Clube",
-      "proximo": "VT - São José x Suzano"
+      "agora": "VT - Osasco x Praia Clube",
+      "proximo": "VT - Campinas x Cruzeiro"
     },
     {
       "id": 106,
       "canal": "SPORTV 3",
-      "agora": "Ginástica Artística: Finais - Roterdâ, Holanda",
-      "proximo": "Além do Salto"
+      "agora": "Além do Salto",
+      "proximo": "SLS - Liga Mundial de Skate Street: Final - Rio de Janeiro"
     },
     {
       "id": 109,
       "canal": "STUDIO UNIVERSAL",
-      "agora": "Natal no Grand Ole Opry",
-      "proximo": "O Retiro de Natal"
+      "agora": "Natal em Aspen",
+      "proximo": "O Tesouro de Natal"
     },
     {
       "id": 110,
       "canal": "TCM",
-      "agora": "Cão - Estrela e Turbo - Gato",
-      "proximo": "Inferno na Montanha"
+      "agora": "Linha Cruzada",
+      "proximo": "Maquia: Quando a Flor Prometida Floresce"
     },
     {
       "id": 111,
       "canal": "TLC",
-      "agora": "4 Mulheres e 1 Marido",
-      "proximo": "4 Mulheres e 1 Marido"
+      "agora": "Meu Grande Casamento Cigano",
+      "proximo": "Meu Grande Casamento Cigano"
     },
     {
       "id": 112,
       "canal": "TNT",
-      "agora": "Todo Mundo Odeia O Chris",
-      "proximo": "Todo Mundo Odeia O Chris"
+      "agora": "Harry Potter e as Relíquias da Morte: Parte 2",
+      "proximo": "Juntos e Misturados"
     },
     {
       "id": 114,
       "canal": "TNT SERIES",
-      "agora": "Major Crimes",
-      "proximo": "Major Crimes"
+      "agora": "Law & Order SVU",
+      "proximo": "Law & Order SVU"
     },
     {
       "id": 116,
       "canal": "TELECINE ACTION",
-      "agora": "Jurassic World: Reino Ameaçado",
-      "proximo": "Oddity - Objetos Obscuros"
+      "agora": "O Alvo 2",
+      "proximo": "Programa Duplo: Truque De Mestre"
     },
     {
       "id": 117,
       "canal": "TELECINE CULT",
-      "agora": "Em Busca Do Ouro",
-      "proximo": "Os Incompreendidos"
+      "agora": "Levante",
+      "proximo": "Tudo Que Imaginamos Como Luz"
     },
     {
       "id": 118,
       "canal": "TELECINE FUN",
-      "agora": "As Aventuras De Peabody & Sherman",
-      "proximo": "Minions"
+      "agora": "Arca de Noé",
+      "proximo": "O Grande Dave"
     },
     {
       "id": 119,
       "canal": "TELECINE PIPOCA",
-      "agora": "O Coletivo",
-      "proximo": "Os Caras Malvados"
+      "agora": "A Sogra Perfeita 2",
+      "proximo": "John Wick 4: Baba Yaga"
     },
     {
       "id": 120,
       "canal": "TELECINE PREMIUM",
-      "agora": "Os Mercenários 4",
-      "proximo": "Restrospectiva Superestreia 2026: Um Lugar Silencioso: Dia Um"
+      "agora": "Restrospectiva Superestreia 2026: Farejando Vingança 2: Cidade Dos Lobos",
+      "proximo": "Restrospectiva Superestreia 2026: Drácula: Uma História de Amor Eterno"
     },
     {
       "id": 121,
       "canal": "TELECINE TOUCH",
-      "agora": "Central Do Brasil",
-      "proximo": "Chernobyl: O Filme"
+      "agora": "E.T: O Extraterrestre",
+      "proximo": "A Saga Crepúsculo: Amanhecer - Parte 2"
     },
     {
       "id": 123,
@@ -316,8 +316,8 @@
     {
       "id": 124,
       "canal": "WARNERCHANNEL",
-      "agora": "Two and a Half Men",
-      "proximo": "The Big Bang Theory"
+      "agora": "Shrek",
+      "proximo": "Shrek 2"
     }
   ]
 }
