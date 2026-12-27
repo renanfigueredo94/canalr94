@@ -1,17 +1,17 @@
 {
-  "atualizadoEm": "2026-12-27T08:25:13+00:00",
+  "atualizadoEm": "2026-12-27T15:29:37+00:00",
   "programas": [
     {
       "id": 6,
       "canal": "AE",
-      "agora": "Guerra No Trânsito",
-      "proximo": "Guerra No Trânsito"
+      "agora": "Quem dá Mais?",
+      "proximo": "Quem dá Mais?"
     },
     {
       "id": 7,
       "canal": "AMC",
-      "agora": "Jogos Mortais 3",
-      "proximo": "Making The Movies"
+      "agora": "Crepúsculo",
+      "proximo": "A Saga Crepúsculo: Lua Nova"
     },
     {
       "id": 8,
@@ -22,302 +22,302 @@
     {
       "id": 10,
       "canal": "ANIMAL PLANET",
-      "agora": "Patrulheiros da Natureza",
-      "proximo": "Celebridade Animal"
+      "agora": "Costa Rica Selvagem",
+      "proximo": "Força-Tarefa Animal"
     },
     {
       "id": 11,
       "canal": "APARECIDA",
-      "agora": "Arquivo A",
-      "proximo": "Celebrar Bem"
+      "agora": "Missa de Aparecida - Santuário Nacional",
+      "proximo": "Sabor de Vida - Melhores Receitas da Semana"
     },
     {
       "id": 12,
       "canal": "BAND NEWS",
-      "agora": "Experimente",
-      "proximo": "Economia Pra Você"
+      "agora": "Fim de Semana Bandnews",
+      "proximo": "Seus Filhos"
     },
     {
       "id": 15,
       "canal": "BAND SPORTS",
-      "agora": "VT - Magnus Futsal x Atlântico",
-      "proximo": "VT - Magnus Futsal x Atlântico"
+      "agora": "Vibe: Volta de Ilhabela 90 km",
+      "proximo": "Copa do Brasil de Futsal: Joinville x Minas - VT"
     },
     {
       "id": 18,
       "canal": "CARTOON NETWORK",
-      "agora": "Os Jovens Titãs em Ação",
-      "proximo": "Os Jovens Titãs em Ação"
+      "agora": "Pedro Coelho 2: O Fugitivo",
+      "proximo": "Ursos Sem Curso"
     },
     {
       "id": 19,
       "canal": "GLOOB",
-      "agora": "Bugados",
-      "proximo": "Bugados"
+      "agora": "Miraculous - As Aventuras de Ladybug",
+      "proximo": "Miraculous - As Aventuras de Ladybug"
     },
     {
       "id": 24,
       "canal": "CINEMAX",
-      "agora": "7 Dias no Inferno",
-      "proximo": "A Novíssima Roupa do Imperador"
+      "agora": "Mulher-maravilha",
+      "proximo": "Aquaman"
     },
     {
       "id": 25,
       "canal": "COMBATE",
-      "agora": "Nascidos Para O Combate 6ª Temporada: Cara De Sapato",
-      "proximo": "Lições De Combate - Judo"
+      "agora": "Kings Championship",
+      "proximo": "Oktagon 99"
     },
     {
       "id": 26,
       "canal": "CULTURA",
-      "agora": "Jornal da Cultura",
-      "proximo": "Viola, Minha Viola"
+      "agora": "Bem Brasil",
+      "proximo": "Mundo da Lua"
     },
     {
       "id": 27,
       "canal": "DISCOVERY CHANNEL",
-      "agora": "Os Quebradores da Banca",
-      "proximo": "Construções no Alasca"
+      "agora": "Largados e Pelados: Campeões do Mundo",
+      "proximo": "Largados e Pelados: Campeões do Mundo"
     },
     {
       "id": 28,
       "canal": "DISCOVERY H&H",
-      "agora": "90 Dias Na Cama",
-      "proximo": "Reformas Incríveis"
+      "agora": "Pesadelo Na Cozinha",
+      "proximo": "Pesadelo na Cozinha com Gordon Ramsay"
     },
     {
       "id": 30,
       "canal": "DISCOVERY KIDS",
-      "agora": "Agente Binky Ao Resgate!",
-      "proximo": "Agente Binky Ao Resgate!"
+      "agora": "O Show da Luna!",
+      "proximo": "O Show da Luna!"
     },
     {
       "id": 31,
       "canal": "DISCOVERY SCIENCE",
-      "agora": "Ases da Construção",
-      "proximo": "Códigos e Conspirações"
+      "agora": "Códigos e Conspirações",
+      "proximo": "Os Durões da História"
     },
     {
       "id": 32,
       "canal": "DISCOVERY THEATER",
-      "agora": "Santuários - Mistérios e Segredos",
-      "proximo": "Museu Mal-Assombrado"
+      "agora": "Rota Perigosa",
+      "proximo": "Destiladores: Mestre Destilador"
     },
     {
       "id": 33,
       "canal": "DISCOVERY TURBO",
-      "agora": "Mestres da Mecânica",
-      "proximo": "Mestres da Mecânica"
+      "agora": "Joias Sobre Rodas",
+      "proximo": "Joias Sobre Rodas"
     },
     {
       "id": 34,
       "canal": "DISCOVERY WORLD",
-      "agora": "O Poder dos Alimentos",
-      "proximo": "Buying Hawaii"
+      "agora": "Vende-se Pântano",
+      "proximo": "Casas de Férias Incríveis"
     },
     {
       "id": 38,
       "canal": "ESPN",
-      "agora": "VT - Everton x Sunderland",
-      "proximo": "Bola da Vez: Diego Cerri, Diretor Esportivo do Red Bull Bragantino"
+      "agora": "Coventry City x Chelsea - Ao Vivo",
+      "proximo": "Sportscenter Abre o Jogo - Ao Vivo"
     },
     {
       "id": 39,
       "canal": "ESPN 2",
-      "agora": "VT - NBA: Indiana Pacers x Utah Jazz",
-      "proximo": "Sportscenter"
+      "agora": "NBB: Corinthians x União Corinthians - Ao Vivo",
+      "proximo": "NBA Action"
     },
     {
       "id": 40,
       "canal": "ESPN 3",
-      "agora": "VT - Sheffield United x Middlesbrough",
-      "proximo": "VT - Hull City x Liverpool"
+      "agora": "VT - NBA: Indiana Pacers x Utah Jazz",
+      "proximo": "VT - NBA: Detroit Pistons x Chicago Bulls"
     },
     {
       "id": 41,
       "canal": "ESPN 4",
-      "agora": "Especial: Vozes da Saudade",
-      "proximo": "VT - NBA: Indiana Pacers x Utah Jazz"
+      "agora": "Yaras, as Guerreiras do Brasil",
+      "proximo": "Al-Nassr x Al-Wasl - Ao Vivo"
     },
     {
       "id": 42,
       "canal": "ESPN 5",
-      "agora": "VT - Futebol Americano Universitário: Virginia x Northwestern",
-      "proximo": "VT - Futebol Americano Universitário: Illinois x North Carolina"
+      "agora": "VT - Sheffield United x Middlesbrough",
+      "proximo": "VT - Blackburn Rovers x Birmingham"
     },
     {
       "id": 45,
       "canal": "GNT",
-      "agora": "Momento Que História É Essa, Porchat?",
-      "proximo": "Diogo Na Cozinha"
+      "agora": "Cozinha Prática Com Rita Lobo",
+      "proximo": "Cozinha Prática Com Rita Lobo"
     },
     {
       "id": 57,
       "canal": "GLOBO NEWS",
-      "agora": "Jornal Das Dez - Ao Vivo",
-      "proximo": "Jornal GloboNews - Edição Das 06h - Ao Vivo"
+      "agora": "Jornal GloboNews - Edição Do Meio-Dia - Ao Vivo",
+      "proximo": "Globo Repórter"
     },
     {
       "id": 59,
       "canal": "HBO",
-      "agora": "Os Pequenos Vestígios",
-      "proximo": "Velozes & Furiosos: Hobbs & Shaw"
+      "agora": "Da Magia à Sedução: Feitiço de Amor",
+      "proximo": "Supergirl"
     },
     {
       "id": 60,
       "canal": "HBO 2",
-      "agora": "Besouro Azul",
-      "proximo": "Zumbilândia"
+      "agora": "Shazam! Fúria dos Deuses",
+      "proximo": "Pai em Tempo Integral"
     },
     {
       "id": 61,
       "canal": "HBO FAMILY",
-      "agora": "Zoom: Academia de Super-Heróis",
-      "proximo": "Hotel Transilvânia 3: Férias Monstruosas"
+      "agora": "O Bicho Vai Pegar 4",
+      "proximo": "Pedro Coelho"
     },
     {
       "id": 64,
       "canal": "HBO PLUS",
-      "agora": "O Homem Sem Sombra",
-      "proximo": "Matrix Resurrections"
+      "agora": "Entrevista com o Demônio",
+      "proximo": "No Limite do Amanhã"
     },
     {
       "id": 67,
       "canal": "HISTORY",
-      "agora": "Mistérios Inexplorados Com Danny Trejo",
-      "proximo": "O Melhor De... Trato Feito"
+      "agora": "Trato Feito",
+      "proximo": "Trato Feito"
     },
     {
       "id": 74,
       "canal": "MEGAPIX",
-      "agora": "Famintos",
-      "proximo": "Casa Da Mãe Joana 2"
+      "agora": "Sing 2",
+      "proximo": "A Saga Crepúsculo: Amanhecer - Parte 1"
     },
     {
       "id": 75,
       "canal": "MULTISHOW",
-      "agora": "Chaves",
-      "proximo": "Chapolin"
+      "agora": "A Vila",
+      "proximo": "A Vila"
     },
     {
       "id": 76,
       "canal": "OFF",
-      "agora": "Respira E Se Inspira",
-      "proximo": "Respira E Se Inspira"
+      "agora": "Ninguém Me Domina",
+      "proximo": "Kaiak"
     },
     {
       "id": 95,
       "canal": "REDE VIDA",
-      "agora": "Juntos com São Miguel",
-      "proximo": "Terço de Nossa Senhora"
+      "agora": "Novena Maria Passa à Frente",
+      "proximo": "Novena dos Filhos e Filhas de São José"
     },
     {
       "id": 98,
       "canal": "SONY CHANNEL",
-      "agora": "Especial: Do Sony Channel, Com Amor - Pixels",
-      "proximo": "The Nanny"
+      "agora": "Especial: Do Sony Channel, Com Amor - Esposa de Mentirinha",
+      "proximo": "Especial: Do Sony Channel, Com Amor - Independence Day"
     },
     {
       "id": 99,
       "canal": "SPACE",
-      "agora": "C.S.I",
-      "proximo": "Hollywood One on One"
+      "agora": "O Especialista",
+      "proximo": "O Demolidor"
     },
     {
       "id": 104,
       "canal": "SPORTV",
-      "agora": "VT - Vasco x Atlético-MG",
-      "proximo": "VT - Paris Saint-Germain x Mamelodi Sundowns"
+      "agora": "VT - Flamengo x Chapecoense",
+      "proximo": "VT - Palmeiras x Coritiba"
     },
     {
       "id": 105,
       "canal": "SPORTV 2",
-      "agora": "Ginástica Rítmica - Finais - Frankfurt, Alemanha",
-      "proximo": "VT - Brusque x Sesc-Flamengo"
+      "agora": "NBB: Cruzeiro x Botafogo - Ao Vivo",
+      "proximo": "Hortência e Paula"
     },
     {
       "id": 106,
       "canal": "SPORTV 3",
-      "agora": "Diamond League - 14ª Etapa - Zurique, Suiça",
-      "proximo": "Diamond League - 15ª Etapa - Dia 1 - Bruxelas, Bélgica"
+      "agora": "Surfe - Melhores Momentos - Etapa de Portugal",
+      "proximo": "Surfe - Melhores Momentos - Etapa de Portugal"
     },
     {
       "id": 109,
       "canal": "STUDIO UNIVERSAL",
-      "agora": "Natal no Salão de Beleza",
-      "proximo": "Hollywood On Set"
+      "agora": "Namorados do Natal Passado",
+      "proximo": "Onde você está, Natal?"
     },
     {
       "id": 110,
       "canal": "TCM",
-      "agora": "Sequestro no Mar Vermelho",
-      "proximo": "Hollywood One On One 2026"
+      "agora": "Caça Explosiva",
+      "proximo": "Operação Corvo"
     },
     {
       "id": 111,
       "canal": "TLC",
-      "agora": "Meu Grande Casamento Cigano",
-      "proximo": "Eu Não Sabia que Estava Grávida"
+      "agora": "A Pequena Grande Família",
+      "proximo": "Filhinho da Mamãe"
     },
     {
       "id": 112,
       "canal": "TNT",
-      "agora": "Hollywood One on One",
-      "proximo": "Hollywood One on One"
+      "agora": "Todo Mundo Odeia O Chris",
+      "proximo": "Todo Mundo Odeia O Chris"
     },
     {
       "id": 114,
       "canal": "TNT SERIES",
-      "agora": "Person of Interest",
+      "agora": "The Mentalist",
       "proximo": "The Mentalist"
     },
     {
       "id": 116,
       "canal": "TELECINE ACTION",
-      "agora": "Bacurau",
-      "proximo": "Velozes E Furiosos 6"
+      "agora": "Velozes E Furiosos: Desafio Em Tóquio",
+      "proximo": "O Espião Que Sabia Demais"
     },
     {
       "id": 117,
       "canal": "TELECINE CULT",
-      "agora": "Que Horas Ela Volta?",
-      "proximo": "Beijos Proibidos"
+      "agora": "Rafiki",
+      "proximo": "Jardim Dos Girassóis"
     },
     {
       "id": 118,
       "canal": "TELECINE FUN",
-      "agora": "Viva! A Babá Morreu",
-      "proximo": "Casa Da Mãe Joana"
+      "agora": "Desapega!",
+      "proximo": "Madagascar 2: A Grande Escapada"
     },
     {
       "id": 119,
       "canal": "TELECINE PIPOCA",
-      "agora": "Tim Maia",
-      "proximo": "Os Aventureiros - A Origem"
+      "agora": "Armadilhas do Passado",
+      "proximo": "Depois do Apocalipse"
     },
     {
       "id": 120,
       "canal": "TELECINE PREMIUM",
-      "agora": "Jogos Mortais X",
-      "proximo": "O Shaolin Do Sertão 2"
+      "agora": "A Viagem Encantada",
+      "proximo": "Preview No Premium"
     },
     {
       "id": 121,
       "canal": "TELECINE TOUCH",
-      "agora": "Todo Mundo (Ainda) Tem Problemas Sexuais",
-      "proximo": "A Minha Canção De Amor"
+      "agora": "Brilho Eterno De Uma Mente Sem Lembranças",
+      "proximo": "Eu Só Posso Imaginar"
     },
     {
       "id": 123,
       "canal": "UNIVERSAL",
-      "agora": "Chicago P.D.",
+      "agora": "Law & Order: Svu",
       "proximo": "Law & Order: Svu"
     },
     {
       "id": 124,
       "canal": "WARNERCHANNEL",
-      "agora": "Young Sheldon",
-      "proximo": "Young Sheldon"
+      "agora": "The Big Bang Theory",
+      "proximo": "The Big Bang Theory"
     }
   ]
 }
